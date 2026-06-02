@@ -1,6 +1,6 @@
 # Hi there, I'm [PRANUSH] 👋
 
-### Data Scientist | AI/ML Researcher
+###  AI/ML Engineer
 
 I am a Data Scientist and AI/ML  Researcher with experience developing and implementing machine learning models to solve complex business problems, increase revenue, and drive customer retention. My expertise spans generative AI, Natural Language Processing (NLP), predictive modeling, and building scalable ML pipelines. 
 
@@ -48,7 +48,7 @@ I am a Data Scientist and AI/ML  Researcher with experience developing and imple
 ### 📊 Professional Experience
 
 <details>
-<summary><strong>Data Scientist | Costco (E-Commerce POC)</strong></summary>
+<summary><strong>AI / Ml Engineer | Costco (E-Commerce POC)</strong></summary>
 <br>
 
 **Overview:** Led a Proof of Concept (POC) for customer call record summarization using Generative AI approaches for a major e-commerce retailer.
